@@ -1,0 +1,44 @@
+<CodeBlock language="gitignore" editable>
+# =========================
+# Node.js / React
+# =========================
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+
+=========================
+Python
+=========================
+pycache/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+Python virtual environments
+venv/
+.venv/
+env/
+**/venv/
+**/.venv/
+**/env/
+=========================
+Environment variables
+=========================
+*/.env
+/.env.
+!/.env.example
+=========================
+Jupyter
+=========================
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+=========================
+Generated files
+=========================
+.virtual_documents/
+*.log
+.DS_Store
+Thumbs.db
+</CodeBlock>
